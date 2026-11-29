@@ -1,0 +1,12 @@
+{
+  "name": "profile-card",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.35.6"
+  }
+}
